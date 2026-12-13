@@ -69,7 +69,7 @@ arboard = { workspace = true, optional = true }
 base64 = { workspace = true, optional = true }
 clap.workspace = true
 crossbeam-channel = { version = "^0.5", optional = true }
-parking_lot = { version = "^0.12.1", optional = true }
+parking_lot = { version = "^0.13.0", optional = true }
 regex = { version = "^1", optional = true }
 textwrap = { version = "~0.16", default-features = false, features = ["unicode-width"], optional = true }
 thiserror = { version = "^2", optional = true }
@@ -96,9 +96,6 @@ mant-ui = { path = "../mant-ui", version = "^0.15.0", features = ["crossterm"], 
 [target.'cfg(target_os = "wasi")'.dependencies]
 ratatui = { workspace = true, optional = true }
 mant-ui = { path = "../mant-ui", version = "^0.15.0", optional = true }
-
-[target.'cfg(windows)'.dependencies]
-crossterm_winapi.workspace = true
 
 [target.'cfg(unix)'.dependencies]
 signal-hook = { workspace = true, optional = true }

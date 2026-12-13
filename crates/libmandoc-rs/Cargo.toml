@@ -46,10 +46,6 @@ serde = { workspace = true, optional = true, features = ["rc"] }
 unicode-width = { workspace = true, optional = true }
 zstd = { workspace = true, optional = true }
 
-[target.'cfg(windows)'.dependencies]
-flate2.workspace = true
-windows-sys.workspace = true
-
 [target.'cfg(target_os = "wasi")'.dependencies]
 flate2.workspace = true
 

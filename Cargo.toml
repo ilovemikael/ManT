@@ -41,38 +41,36 @@ all = "warn"
 pedantic = "warn"
 
 [workspace.dependencies]
-anstream = "1.0.0"
-anstyle = "1.0.14"
+anstream = "1.0.1"
+anstyle = "1.0.15"
 arboard = { version = "3.7.0", default-features = false, features = ["wayland-data-control"] }
 base64 = "0.23.1"
-clap = { version = "4.6.7", default-features = false, features = ["color", "derive", "error-context", "help", "std", "suggestions", "usage"] }
+clap = { version = "4.6.10", default-features = false, features = ["color", "derive", "error-context", "help", "std", "suggestions", "usage"] }
 crossterm = "0.29.0"
-crossterm_winapi = "0.9.1"
 flate2 = { version = "1.1.11", default-features = false, features = ["rust_backend"] }
-grep-matcher = "0.1.9"
-grep-regex = "0.1.14"
+grep-matcher = "0.1.10"
+grep-regex = "0.1.15"
 libc = "0.2.191"
-regex-syntax = "0.8.11"
-regex-automata = { version = "0.4.18", default-features = false, features = ["std", "syntax", "nfa-thompson", "unicode"] }
+regex-syntax = "0.8.12"
+regex-automata = { version = "0.4.19", default-features = false, features = ["std", "syntax", "nfa-thompson", "unicode"] }
 pulldown-cmark = { version = "0.13.6", default-features = false }
 ratatui = { version = "0.30.2", default-features = false }
 # Keep the SDK and its generated glue on the same upstream release.
-rmcp = { version = "=3.12.1", default-features = false, features = ["macros", "server", "transport-io"] }
-rmcp-macros = "=3.12.1"
+rmcp = { version = "=3.13.0", default-features = false, features = ["macros", "server", "transport-io"] }
+rmcp-macros = "=3.13.0"
 schemars = "=1.2.3"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sha2 = { version = "0.11.1", default-features = false }
-signal-hook = "0.4.5"
+sha2 = { version = "0.11.3", default-features = false }
+signal-hook = "0.4.6"
 tar = { version = "0.4.46", default-features = false }
 toml = "1.2"
 tokio = { version = "1", default-features = false, features = ["io-std", "io-util", "macros", "rt", "sync"] }
-unicode-segmentation = "^1.12"
-unicode-width = "0.2.2"
-ureq = { version = "3.5.0", default-features = false, features = ["rustls"] }
-windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Storage_FileSystem"] }
-zip = { version = "9.7.3", default-features = false, features = ["deflate-flate2"] }
-zstd = { version = "0.14.4", default-features = false }
+unicode-segmentation = "^1.14"
+unicode-width = "0.2.3"
+ureq = { version = "3.6.0", default-features = false, features = ["rustls"] }
+zip = { version = "9.9.0", default-features = false, features = ["deflate-flate2"] }
+zstd = { version = "0.14.5", default-features = false }
 
 [profile.release]
 codegen-units = 1
